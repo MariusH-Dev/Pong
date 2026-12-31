@@ -67,7 +67,7 @@ Das Projekt ist in mehrere Klassen aufgeteilt, um eine klare Struktur und Wieder
 
 ## Weiterentwicklungsmöglichkeiten
 
-- **KI-Verbesserungen**: Der Computergegner könnte noch weiter verbessert werden, um verschiedene Spielstile und Schwierigkeitsstufen zu ermöglichen.
+- **AI-Verbesserungen**: Der Computergegner könnte noch weiter verbessert werden, um verschiedene Spielstile und Schwierigkeitsstufen zu ermöglichen.
 - **Multiplayer**: Ein zukünftiges Ziel ist die Implementierung eines Multiplayers, damit Spieler gegeneinander antreten können.
 - **Neue Power-Ups**: Obwohl es bereits ein Power-Up für größere Paddles gibt, könnten zusätzliche Power-Ups das Spiel noch dynamischer gestalten. Mögliche Ideen sind:
   - **Geschwindigkeitserhöhung**: Ein Power-Up, das die Geschwindigkeit des Balls oder der Paddles für kurze Zeit erhöht.
